@@ -97,10 +97,52 @@ export const FAQS = [
   },
   {
     q: "Can the menu be customised?",
-    a: "Yes. Tell us what you would like to serve and your budget per plate, and we will put a menu together around it.",
+    a: "Yes. We cook vegetarian as well as chicken and mutton dishes. Tell us what you would like to serve and your budget per plate, and we will put a menu together around it.",
   },
   {
     q: "Do you cater small home gatherings?",
     a: "Yes, we cater house parties and family functions as well as larger events. Share your guest count on WhatsApp and we will tell you what is possible.",
   },
 ];
+
+// Hindi content
+export const NONVEG_HI = [
+  {
+    title: "चिकन के व्यंजन",
+    items: [
+      "बटर चिकन",
+      "चिकन टिक्का",
+      "तंदूरी चिकन",
+      "कढ़ाई चिकन",
+      "चिकन कोरमा",
+      "चिकन बिरयानी",
+      "चिकन सीख कबाब",
+    ],
+  },
+  {
+    title: "मटन के व्यंजन",
+    items: [
+      "मटन रोगन जोश",
+      "मटन कोरमा",
+      "मटन करी",
+      "कीमा मटर",
+      "मटन बिरयानी",
+      "मटन सीख कबाब",
+      "मटन निहारी",
+    ],
+  },
+];
+
+export const BARTENDING_HI = {
+  title: "बारटेंडिंग सेवा",
+  text: "आपकी पार्टी, शादी या फंक्शन के लिए बारटेंडर और बार काउंटर की सुविधा। हमारे बारटेंडर मेहमानों को कॉकटेल, मॉकटेल और ड्रिंक्स सलीके से सर्व करते हैं।",
+  points: [
+    "शादी, कॉकटेल पार्टी और हाउस पार्टी के लिए बारटेंडर",
+    "कॉकटेल और मॉकटेल काउंटर",
+    "गिलास, बर्फ़ और बार सेटअप",
+    "साउथ दिल्ली के सभी इलाकों में उपलब्ध",
+  ],
+  cta: "बारटेंडर बुक करें",
+  waMessage:
+    "नमस्ते सितारा कैटरिंग, मुझे साउथ दिल्ली में पार्टी के लिए बारटेंडर चाहिए।\nतारीख: \nमेहमान: \nइलाका: ",
+};

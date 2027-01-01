@@ -1,9 +1,11 @@
 import Image from "next/image";
 import {
   AREAS,
+  BARTENDING_HI,
   DEFAULT_WA_MESSAGE,
   FAQS,
   MENU,
+  NONVEG_HI,
   PHONE_DISPLAY,
   PHONE_E164,
   SERVICES,
@@ -90,6 +92,7 @@ export default function Home() {
         <nav aria-label="Main">
           <a href="#services">Services</a>
           <a href="#menu">Menu</a>
+          <a href="#bartending">Bartending</a>
           <a href="#areas">Areas</a>
           <a href="#faq">FAQ</a>
         </nav>
@@ -154,12 +157,37 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <h3 className="sub-head" lang="hi">चिकन और मटन के व्यंजन</h3>
+          <div className="menu" lang="hi">
+            {NONVEG_HI.map((m) => (
+              <div key={m.title} className="menu-col">
+                <h3>{m.title}</h3>
+                <ul>
+                  {m.items.map((i) => (
+                    <li key={i}>{i}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
           <p className="note">
             Every menu is customised to your occasion and budget.{" "}
             <a href={whatsappLink("Hi Sitara Catering, please share your catering menu and rates.")}>
               Ask for the full menu on WhatsApp →
             </a>
           </p>
+        </section>
+
+        <section id="bartending" className="section bar" lang="hi">
+          <p className="eyebrow">Bartending</p>
+          <h2>{BARTENDING_HI.title}</h2>
+          <p className="lead">{BARTENDING_HI.text}</p>
+          <ul className="ticks">
+            {BARTENDING_HI.points.map((p) => (
+              <li key={p}>{p}</li>
+            ))}
+          </ul>
+          <WhatsAppButton message={BARTENDING_HI.waMessage}>{BARTENDING_HI.cta}</WhatsAppButton>
         </section>
 
         <section id="team" className="section">
@@ -196,6 +224,20 @@ export default function Home() {
               />
               <figcaption>A team that works like family</figcaption>
             </figure>
+            {[1, 2, 3].map((n) => (
+              <figure key={n}>
+                <Image
+                  src={`/images/team-member-${n}.jpg`}
+                  alt="Sitara Catering team member"
+                  width={[543, 747, 900][n - 1]}
+                  height={[1133, 953, 1167][n - 1]}
+                  sizes="(max-width: 800px) 100vw, 33vw"
+                />
+                <figcaption>
+                  {["Taking your orders", "Planning the next menu", "Part of the Sitara family"][n - 1]}
+                </figcaption>
+              </figure>
+            ))}
           </div>
         </section>
 

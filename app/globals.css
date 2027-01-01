@@ -426,3 +426,36 @@ img {
     justify-content: center;
   }
 }
+
+/* Hindi content */
+[lang="hi"] h2,
+[lang="hi"] h3,
+h3[lang="hi"] {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.sub-head {
+  font-size: 1.5rem;
+  margin: 2.5rem 0 1rem;
+}
+
+.ticks {
+  list-style: none;
+  margin: 1.5rem 0 2rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.ticks li {
+  padding-left: 1.8rem;
+  position: relative;
+}
+
+.ticks li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: var(--saffron);
+}

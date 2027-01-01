@@ -6,7 +6,7 @@ import "./globals.css";
 const display = Fraunces({ variable: "--font-display", subsets: ["latin"] });
 const body = Mukta({
   variable: "--font-body",
-  subsets: ["latin"],
+  subsets: ["latin", "devanagari"],
   weight: ["400", "500", "700"],
 });
 
@@ -27,6 +27,13 @@ export const metadata: Metadata = {
     "corporate catering South Delhi",
     "veg caterers South Delhi",
     "bulk food order South Delhi",
+    "non veg caterers South Delhi",
+    "chicken and mutton catering South Delhi",
+    "bartender service South Delhi",
+    "bartender for party South Delhi",
+    "साउथ दिल्ली कैटरिंग",
+    "चिकन मटन कैटरिंग",
+    "बारटेंडर सेवा साउथ दिल्ली",
     ...AREAS.flatMap((a) => [`caterers in ${a}`, `catering services in ${a}`]),
   ],
   openGraph: {

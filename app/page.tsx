@@ -4,6 +4,7 @@ import {
   BARTENDING_HI,
   DEFAULT_WA_MESSAGE,
   FAQS,
+  HEAD_HALWAI,
   MENU,
   NONVEG_HI,
   PHONE_DISPLAY,
@@ -193,6 +194,19 @@ export default function Home() {
         <section id="team" className="section">
           <p className="eyebrow">Our kitchen</p>
           <h2>The people behind your food</h2>
+          <figure className="halwai">
+            <Image
+              src="/images/head-halwai.jpg"
+              alt="The main halwai of Sitara Catering, Khirki Extension, South Delhi"
+              width={520}
+              height={520}
+              sizes="220px"
+            />
+            <figcaption>
+              <p className="eyebrow">{HEAD_HALWAI.role}</p>
+              <blockquote>“{HEAD_HALWAI.quote}”</blockquote>
+            </figcaption>
+          </figure>
           <div className="gallery">
             <figure>
               <Image

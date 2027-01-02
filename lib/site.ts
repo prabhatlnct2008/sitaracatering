@@ -21,6 +21,7 @@ export const AREAS = [
   "Lajpat Nagar",
   "South Extension",
   "Malviya Nagar",
+  "Khirki Extension",
   "Vasant Kunj",
   "Vasant Vihar",
   "Safdarjung Enclave",
@@ -145,4 +146,10 @@ export const BARTENDING_HI = {
   cta: "बारटेंडर बुक करें",
   waMessage:
     "नमस्ते सितारा कैटरिंग, मुझे साउथ दिल्ली में पार्टी के लिए बारटेंडर चाहिए।\nतारीख: \nमेहमान: \nइलाका: ",
+};
+
+export const HEAD_HALWAI = {
+  role: "Our main halwai",
+  quote:
+    "Shinchan ki inspiration se maine khana banana sikha. Kai saalon se mai paneer, mutton, white sauce pasta, red sauce pasta Khirki Extension me bana raha hu.",
 };

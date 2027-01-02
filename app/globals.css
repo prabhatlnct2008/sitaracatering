@@ -459,3 +459,37 @@ h3[lang="hi"] {
   left: 0;
   color: var(--saffron);
 }
+
+/* Main halwai */
+.halwai {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.2rem, 4vw, 2.5rem);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--saffron);
+  border-radius: 18px;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  margin-bottom: 2rem;
+}
+
+.halwai img {
+  width: clamp(120px, 22vw, 220px);
+  flex: none;
+  border-radius: 50%;
+  border: 5px solid var(--tint);
+}
+
+.halwai blockquote {
+  font-family: var(--font-display), Georgia, serif;
+  font-size: clamp(1.15rem, 2.2vw, 1.6rem);
+  line-height: 1.4;
+  color: var(--maroon-dark);
+}
+
+@media (max-width: 600px) {
+  .halwai {
+    flex-direction: column;
+    text-align: center;
+  }
+}
